@@ -29,18 +29,24 @@
       ]
     },
     {
-      "id": "antikythera",
-      "title": "Antikythera Mechanism",
-      "subtitle": "Greece, over 2,000 years old",
-      "color": "#7A8F5A",
-      "facts": [
-        { "value": "30", "label": "gears survive" },
-        { "value": "1901", "label": "found in a shipwreck" }
-      ],
-      "pages": [
-        { "heading": "A machine for the sky", "text": "Turning a handle moved bronze gears that followed the Sun and Moon and predicted eclipses." },
-        { "heading": "Still a puzzle", "text": "Only part of it survived under the sea, so researchers are still working out the rest." }
-      ]
+ {
+  "id": "edo-waterways",
+  "title": "Edo's Waterworks",
+  "subtitle": "Japan, 17th century",
+  "color": "#527F91",
+  "facts": [
+    { "value": "43 km", "label": "length of the Tamagawa Aqueduct" },
+    { "value": "1654", "label": "year the aqueduct was completed" }
+  ],
+  "pages": [
+    {
+      "heading": "Engineering through gravity",
+      "text": "As Edo's population grew, its existing water supply became insufficient. Completed in 1654, the Tamagawa Aqueduct carried fresh water approximately 43 kilometers from the Tama River to Edo. Engineers carefully calculated the gradient so water could flow naturally without mechanical pumps."
+    },
+    {
+      "heading": "A city powered by water",
+      "text": "Edo's waterworks supplied drinking water through networks of canals and underground wooden pipes. Water also supported agriculture, firefighting, gardens, and city moats. Meanwhile, rivers and canals throughout Japan transported goods and connected commercial communities."
     }
   ]
+}
 }
