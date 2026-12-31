@@ -23,7 +23,7 @@ import com.pico.spatial.ui.design.PicoTheme
 import com.pico.spatial.ui.design.Text
 
 val PANEL_WIDTH = 640.dp
-val PANEL_HEIGHT = 520.dp
+val PANEL_HEIGHT = 640.dp
 
 private val Paper = Color(0xFFF4F1EA)
 private val Ink = Color(0xFF12343B)

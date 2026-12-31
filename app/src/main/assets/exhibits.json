@@ -29,24 +29,18 @@
       ]
     },
     {
- {
-  "id": "edo-waterways",
-  "title": "Edo's Waterworks",
-  "subtitle": "Japan, 17th century",
-  "color": "#527F91",
-  "facts": [
-    { "value": "43 km", "label": "length of the Tamagawa Aqueduct" },
-    { "value": "1654", "label": "year the aqueduct was completed" }
-  ],
-  "pages": [
-    {
-      "heading": "Engineering through gravity",
-      "text": "As Edo's population grew, its existing water supply became insufficient. Completed in 1654, the Tamagawa Aqueduct carried fresh water approximately 43 kilometers from the Tama River to Edo. Engineers carefully calculated the gradient so water could flow naturally without mechanical pumps."
-    },
-    {
-      "heading": "A city powered by water",
-      "text": "Edo's waterworks supplied drinking water through networks of canals and underground wooden pipes. Water also supported agriculture, firefighting, gardens, and city moats. Meanwhile, rivers and canals throughout Japan transported goods and connected commercial communities."
+      "id": "edo-waterways",
+      "title": "Edo's Waterworks",
+      "subtitle": "Japan, 17th century",
+      "color": "#527F91",
+      "facts": [
+        { "value": "43 km", "label": "length of the Tamagawa Aqueduct" },
+        { "value": "1654", "label": "year the aqueduct was completed" }
+      ],
+      "pages": [
+        { "heading": "Engineering through gravity", "text": "As Edo's population grew, its existing water supply became insufficient. Completed in 1654, the Tamagawa Aqueduct carried fresh water approximately 43 kilometers from the Tama River to Edo. Engineers carefully calculated the gradient so water could flow naturally without mechanical pumps." },
+        { "heading": "A city powered by water", "text": "Edo's waterworks supplied drinking water through networks of canals and underground wooden pipes. Water also supported agriculture, firefighting, gardens, and city moats. Meanwhile, rivers and canals throughout Japan transported goods and connected commercial communities." }
+      ]
     }
   ]
-}
 }
