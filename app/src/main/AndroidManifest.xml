@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:name=".SpatialApplication"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ExhibitWalk">
+
+        <activity
+            android:name=".LaunchActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <meta-data
+                android:name="pico.spatial.stage.id"
+                android:value="ExhibitStage" />
+            <!-- 1 = Mixed: the exhibits appear inside the real room -->
+            <meta-data
+                android:name="pico.spatial.stage.style"
+                android:value="1" />
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,46 @@
+{
+  "exhibits": [
+    {
+      "id": "rosetta",
+      "title": "Rosetta Stone",
+      "subtitle": "Egypt, 196 BC",
+      "color": "#5B6066",
+      "facts": [
+        { "value": "3", "label": "scripts" },
+        { "value": "1799", "label": "found" }
+      ],
+      "pages": [
+        { "heading": "One message, three ways", "text": "The same decree is carved in hieroglyphs, in Demotic and in Ancient Greek." },
+        { "heading": "Why it matters", "text": "Scholars could read the Greek. That helped them work out how to read hieroglyphs." }
+      ]
+    },
+    {
+      "id": "wave",
+      "title": "The Great Wave",
+      "subtitle": "Katsushika Hokusai, about 1831",
+      "color": "#2F5D8A",
+      "facts": [
+        { "value": "3", "label": "boats" },
+        { "value": "36", "label": "Views of Mount Fuji, the series name" }
+      ],
+      "pages": [
+        { "heading": "Look for the mountain", "text": "The small snowy peak in the middle is Mount Fuji. The wave makes it look tiny." },
+        { "heading": "Made to be copied", "text": "This is a woodblock print, so many copies were made from the same carved blocks." }
+      ]
+    },
+    {
+      "id": "antikythera",
+      "title": "Antikythera Mechanism",
+      "subtitle": "Greece, over 2,000 years old",
+      "color": "#7A8F5A",
+      "facts": [
+        { "value": "30", "label": "gears survive" },
+        { "value": "1901", "label": "found in a shipwreck" }
+      ],
+      "pages": [
+        { "heading": "A machine for the sky", "text": "Turning a handle moved bronze gears that followed the Sun and Moon and predicted eclipses." },
+        { "heading": "Still a puzzle", "text": "Only part of it survived under the sea, so researchers are still working out the rest." }
+      ]
+    }
+  ]
+}
